@@ -6,7 +6,9 @@ read a file dragged from the FileExplorer outside Cuis onto the Cuis
 desktop.
 
 ## The answer
-An example class which implements a method which is called when a file with a name ending with ```book.xml``` is dropped onto the desktop.
+An example class ```ReadDroppedFile```  which implements a method 
+```readDocBookFromFileEntry: aFileEntry```
+which is called when a file with a name ending with ```book.xml``` is dropped onto the desktop.
 
 ````
 'From Cuis7.3 [latest update: #7102] on 9 May 2025 at 7:21:59 pm'!

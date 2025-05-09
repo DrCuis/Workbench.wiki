@@ -93,3 +93,25 @@ gives
 
 Let's take ImageReadWriter as an example to see how the file reading is implemented.
 
+The list of classes which provide file reading services if built dynamically
+````
+FileList>>itemsForFileEntry: aFileEntry
+````
+
+Thus if I implement an example class
+````
+Object subclass: #ReadDroppedFile
+	instanceVariableNames: ''
+	classVariableNames: ''
+	poolDictionaries: ''
+	category: 'MyFileDragAndDropExample'
+````
+with a class method
+
+````
+		 
+fileReaderServicesForFileEntry: aFileName suffix: aSuffix
+
+self halt.
+````
+This method is also called when ```FileList>>itemsForFileEntry: aFileEntry``` is run.

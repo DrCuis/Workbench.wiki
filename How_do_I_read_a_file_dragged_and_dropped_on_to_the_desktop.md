@@ -157,7 +157,9 @@ Object subclass: #ReadDroppedFile
 	poolDictionaries: ''
 	category: 'MyFileDragAndDropExample'
 ````
-with a class method
+with 
+
+### Three class methods
 
 ````
 		 
@@ -193,6 +195,6 @@ https://github.com/Cuis-Smalltalk/Erudite
 to open it.
 "
 ````
-This method is also called when ```FileList>>itemsForFileEntry: aFileEntry``` is run.
+These three methods on the class side are sufficient to get a file reading service implemented which is activated when a file is dropped unto the desktop.
 
 --Hannes Hirzel

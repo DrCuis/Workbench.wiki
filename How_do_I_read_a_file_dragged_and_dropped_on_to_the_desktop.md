@@ -1,4 +1,12 @@
+## The question
+https://lists.cuis.st/mailman/archives/cuis-dev/2025-April/010837.html
 
+I am looking for hints/an explantation/howTo which explains how I can 
+read a file dragged from the FileExplorer outside Cuis onto the Cuis 
+desktop.
+
+
+## Steps for developing an answer
 
 DrGeo 19.06 version at https://launchpad.net/drgeo/trunk/19.09
 has an implementation of this.

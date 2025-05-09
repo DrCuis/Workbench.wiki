@@ -163,6 +163,29 @@ with a class method
 		 
 fileReaderServicesForFileEntry: aFileName suffix: aSuffix
 
+(aFileName name endsWith: 'book.xml') ifTrue: [
+	
+		^ { self serviceReadDocBookFile } ].
+
+````
+
+````
+serviceReadDocBookFile 
+
+^ (SimpleServiceEntry
+		provider: self 
+		label: 'import as DocBook file'
+		selector: #readDocBookFromFileEntry:
+		description: 'import image as DocBook'
+		buttonLabel: 'import DocBook'
+		icon: #imageIcon
+		) argumentGetter: [ :fileList | fileList selectedFileEntry ]
+
+
+````
+
+````
+readDocBookFromFileEntry: aFileEntry
 self halt. 
 "Implement the Docbook file reading call here: 
 i.e. a call to Erudite

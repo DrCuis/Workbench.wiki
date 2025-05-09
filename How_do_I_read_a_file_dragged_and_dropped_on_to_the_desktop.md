@@ -166,3 +166,5 @@ fileReaderServicesForFileEntry: aFileName suffix: aSuffix
 self halt.
 ````
 This method is also called when ```FileList>>itemsForFileEntry: aFileEntry``` is run.
+
+--Hannes Hirzel

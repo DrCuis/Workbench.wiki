@@ -163,7 +163,12 @@ with a class method
 		 
 fileReaderServicesForFileEntry: aFileName suffix: aSuffix
 
-self halt.
+self halt. 
+"Implement the Docbook file reading call here: 
+i.e. a call to Erudite
+https://github.com/Cuis-Smalltalk/Erudite
+to open it.
+"
 ````
 This method is also called when ```FileList>>itemsForFileEntry: aFileEntry``` is run.
 

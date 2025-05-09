@@ -65,6 +65,20 @@ fileReaderServicesForFileEntry: filename suffix: suffix
 		(aClass class includesSelector: #fileReaderServicesForFile:suffix:)])  sorted: [:a :b | a name < b name] 
 ````
 
+In Cuis #fileReaderServicesForFile:suffix: is called
+#fileReaderServicesForFileEntry:suffix:
+
+So search for implementors of it with
+````
+(Smalltalk allClasses select: [:aClass| 
+		(aClass class includesSelector: #fileReaderServicesForFileEntry:suffix:)])  sorted: [:a :b | a name < b name] 
+````
+
+
+
+
+
+
 Adapted to
 ````
 (Smalltalk allClasses select: [:aClass| 

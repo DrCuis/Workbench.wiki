@@ -5,8 +5,10 @@ has an implementation of this.
 https://lists.cuis.st/mailman/archives/cuis-dev/2025-April/010839.html
 (not checked out yet)
 
-The implementation is probably similar to the implementation in Squeak:
-### [SimpleServiceEntry](https://wiki.squeak.org/squeak/2380)
+The implementation is probably similar to the implementation in Squeak. In Squeak there is a class called SimpleServiceEntry
+### SimpleServiceEntry
+
+Squeak wiki: [SimpleServiceEntry](https://wiki.squeak.org/squeak/2380)
 
 Cuis has a class with the same name, e.g. ChangeList>>serviceContents refers to this class.
 

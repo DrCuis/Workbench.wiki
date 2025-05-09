@@ -5,6 +5,55 @@ I am looking for hints/an explantation/howTo which explains how I can
 read a file dragged from the FileExplorer outside Cuis onto the Cuis 
 desktop.
 
+## The answer
+An example class which implements a method which is called when a file with a name ending with ```book.xml``` is dropped onto the desktop.
+
+````
+'From Cuis7.3 [latest update: #7102] on 9 May 2025 at 7:21:59 pm'!
+!classDefinition: #ReadDroppedFile category: #MyFileDragAndDropExample!
+Object subclass: #ReadDroppedFile
+	instanceVariableNames: ''
+	classVariableNames: ''
+	poolDictionaries: ''
+	category: 'MyFileDragAndDropExample'!
+
+"-- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- "!
+
+!classDefinition: 'ReadDroppedFile class' category: #MyFileDragAndDropExample!
+ReadDroppedFile class
+	instanceVariableNames: ''!
+
+!ReadDroppedFile class methodsFor: 'as yet unclassified' stamp: 'hjh 5/9/2025 19:07:40'!
+fileReaderServicesForFileEntry: aFileName suffix: aSuffix
+
+
+(aFileName name endsWith: 'book.xml') ifTrue: [
+	
+		^ { self serviceReadDocBookFile } ].
+
+	^#()! !
+
+!ReadDroppedFile class methodsFor: 'as yet unclassified' stamp: 'hjh 5/9/2025 19:20:23'!
+readDocBookFromFileEntry: aFileEntry
+
+Transcript show: aFileEntry name; cr! !
+
+!ReadDroppedFile class methodsFor: 'as yet unclassified' stamp: 'hjh 5/9/2025 19:19:15'!
+serviceReadDocBookFile
+
+
+^ (SimpleServiceEntry
+		provider: self 
+		label: 'import as DocBook file'
+		selector: #readDocBookFromFileEntry:
+		description: 'import image as DocBook'
+		buttonLabel: 'import DocBook'
+		icon: #imageIcon
+		) argumentGetter: [ :fileList | fileList selectedFileEntry ]! !
+
+````
+
+
 
 ## Steps for developing an answer
 

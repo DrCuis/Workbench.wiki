@@ -6,3 +6,4 @@ https://lists.cuis.st/mailman/archives/cuis-dev/2025-April/010839.html
 
 The implementation is probably similar to the implementation in Squeak:
 - [SimpleServiceEntry](https://wiki.squeak.org/squeak/2380)
+- [List of classes which provide file reader services](https://wiki.squeak.org/squeak/1005)

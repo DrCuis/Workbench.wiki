@@ -40,3 +40,10 @@ Feature require: 'Sound'.
 (g5 1.0 500)
 )) storeWAVOnFileNamed: 'maryhadalittlelamb.wav'
 ````
+
+And play it with
+
+````
+ (SampledSound fromWaveFileNamed: 'maryhadalittlelamb.wav') play
+````
+Source: http://wiki.squeak.org/squeak/152

@@ -65,23 +65,21 @@ fileReaderServicesForFileEntry: filename suffix: suffix
 		(aClass class includesSelector: #fileReaderServicesForFile:suffix:)])  sorted: [:a :b | a name < b name] 
 ````
 
-In Cuis #fileReaderServicesForFile:suffix: is called
+The Squeak method #fileReaderServicesForFile:suffix: is called
 #fileReaderServicesForFileEntry:suffix:
+in Cuis
 
-So search for implementors of it with
+So search in Cuis for implementors of #fileReaderServicesForFileEntry:suffix: with the following code
 ````
 (Smalltalk allClasses select: [:aClass| 
 		(aClass class includesSelector: #fileReaderServicesForFileEntry:suffix:)])  sorted: [:a :b | a name < b name] 
 ````
 
-
-
-
-
-
-Adapted to
+gives
 ````
-(Smalltalk allClasses select: [:aClass| 
-		aClass class includesSelector: #serviceContents])  sorted: [:a :b | a name < b name]  
+{ChangeList . ChangeSet . CodeFileBrowser . CodePackageFile . GZipReadStream . GZipWriteStream . ImageReadWriter . TrueTypeFontFamily . ZipArchive} .
 ````
-gives ```{ChangeList}```
+
+
+Let's take ImageReadWriter as an example to see how the file reading is implemented.
+

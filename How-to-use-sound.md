@@ -3,7 +3,7 @@
 Feature require: 'Sound'.
 ````
 
-## Example
+## First example
 ````
 (AbstractSound noteSequenceOn: 
     PluckedSound default from: 
@@ -47,3 +47,19 @@ And play it with
  (SampledSound fromWaveFileNamed: 'maryhadalittlelamb.wav') play
 ````
 Source: http://wiki.squeak.org/squeak/152
+
+## Class AbstractSound
+
+Adapted from: http://wiki.squeak.org/squeak/2125
+
+AbstractSound is a the superclass which represents sounds. It's abstract, which means that generally you'll be working with one of its subclasses instead of AbstractSound directly.
+
+````
+ AbstractSound new play
+````
+
+just gives an error.
+
+See the first example above how to use it.
+
+The usual way to use these methods is with classes that inherit from AbstractSound, such as on the Squeak wiki: [SampledSound](http://wiki.squeak.org/squeak/5998) or [FMSound](http://wiki.squeak.org/squeak/4085). 

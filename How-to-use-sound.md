@@ -19,7 +19,7 @@ Feature require: 'Sound'.
 
 ````
 
-
+Source: http://wiki.squeak.org/squeak/152
 
 ## How to generate a 'WAV' file
 

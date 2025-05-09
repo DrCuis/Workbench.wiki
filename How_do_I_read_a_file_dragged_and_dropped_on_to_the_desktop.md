@@ -5,8 +5,30 @@ has an implementation of this.
 https://lists.cuis.st/mailman/archives/cuis-dev/2025-April/010839.html
 
 The implementation is probably similar to the implementation in Squeak:
-- [SimpleServiceEntry](https://wiki.squeak.org/squeak/2380)
-- [List of classes which provide file reader services](https://wiki.squeak.org/squeak/1005)
+### [SimpleServiceEntry](https://wiki.squeak.org/squeak/2380)
+
+Cuis has a class with the same name, e.g. ChangeList>>serviceContents refers to this class.
+
+ChangeList
+
+````
+
+serviceContents
+     "Answer a service for opening a changelist browser on a file"
+
+     ^ (SimpleServiceEntry
+         provider: self
+         label: 'open code changes'
+         selector: #browseContents:
+         description: 'open a code file contents tool on this file'
+         buttonLabel: 'all changes'
+         icon: #changesIcon)
+             sortOrder: 20
+
+````
+
+
+### [List of classes which provide file reader services](https://wiki.squeak.org/squeak/1005) (in Squeak)
 
 ````
 (Smalltalk allClasses select: [:aClass| 

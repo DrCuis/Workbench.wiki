@@ -28,6 +28,35 @@ serviceContents
 
 ````
 
+In Cuis the class SimpleServiceEntry has 29 users.
+For example the ImageReadWriter class has #serviceReadImage.
+
+````
+serviceReadImage
+	"Answer the service of importing an image"
+
+	^ (SimpleServiceEntry
+		provider: self 
+		label: 'import as ImageMorph'
+		selector: #imageMorphFromFileEntry:
+		description: 'import image as ImageMorph'
+		buttonLabel: 'import image'
+		icon: #imageIcon
+		) argumentGetter: [ :fileList | fileList selectedFileEntry ]
+````
+
+This is called by
+````
+fileReaderServicesForFileEntry: filename suffix: suffix
+	"FileList buttons that read a TrueType font on contents."
+
+	( self allTypicalFileExtensions includes: suffix) ifTrue: [
+		^ { self serviceReadImage } ].
+
+	^#()
+````
+
+
 
 ### [List of classes which provide file reader services](https://wiki.squeak.org/squeak/1005) (in Squeak)
 
@@ -35,3 +64,10 @@ serviceContents
 (Smalltalk allClasses select: [:aClass| 
 		(aClass class includesSelector: #fileReaderServicesForFile:suffix:)])  sorted: [:a :b | a name < b name] 
 ````
+
+Adapted to
+````
+(Smalltalk allClasses select: [:aClass| 
+		aClass class includesSelector: #serviceContents])  sorted: [:a :b | a name < b name]  
+````
+gives ```{ChangeList}```

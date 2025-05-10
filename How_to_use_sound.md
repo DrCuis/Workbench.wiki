@@ -226,6 +226,11 @@ bachFugueVoice1On: aSound
 		(523  1.60 268)).
 ````
 
+Explore the 'examples' category of class 'AbstractSound'. For example
+
+````
+FMSound majorChord play
+````
 
 
 ## How to generate a 'WAV' file

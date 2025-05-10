@@ -63,3 +63,12 @@ just gives an error.
 See the first example above how to use it.
 
 The usual way to use these methods is with classes that inherit from AbstractSound, such as on the Squeak wiki: SampledSound http://wiki.squeak.org/squeak/2125 or [FMSound](http://wiki.squeak.org/squeak/4085). 
+
+TODO:add list of implemented instruments/sounds here
+
+## Example with specifying the tune with Solfège (do re mi)
+
+TODO: use a Dictionary object and as illustration a very basic canon
+
+https://en.wikipedia.org/wiki/Fr%C3%A8re_Jacques
+

@@ -69,7 +69,7 @@ TODO:add list of implemented instruments/sounds here
 ## Example with specifying the tune with Solfège (do re mi)
 
 
-TODO: use a Dictionary object and as illustration a very basic canon
+TODO: use a Dictionary object to map [Solfège](https://en.wikipedia.org/wiki/Solf%C3%A8ge) sound indication and use as illustration a very basic canon
 
 [Frère Jacques](https://en.wikipedia.org/wiki/Fr%C3%A8re_Jacques) (Brother John)
 

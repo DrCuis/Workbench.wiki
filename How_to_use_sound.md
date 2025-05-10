@@ -73,4 +73,6 @@ TODO: use a Dictionary object to map [Solfège](https://en.wikipedia.org/wiki/So
 
 [Frère Jacques](https://en.wikipedia.org/wiki/Fr%C3%A8re_Jacques) (Brother John)
 
+to create a WAV version of https://en.wikipedia.org/wiki/File:Fr%C3%A8re_Jacques.ogg
+
 

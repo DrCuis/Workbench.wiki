@@ -16,3 +16,6 @@ Hernan Morales Durand: blog
     each localName = 'geographical_region' ].
 ````
 
+## Writing an XML file
+
+*https://wiki.squeak.org/squeak/6338*

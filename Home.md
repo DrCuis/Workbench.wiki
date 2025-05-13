@@ -17,7 +17,7 @@ https://wiki.squeak.org/squeak/1145
 
 About creating a subclass of ColoredBoxMorph and overriding the method #drawOn:
 
-````
+````smalltalk
 !classDefinition: #CrossMorph category: 'MorphSubclassDemo'!
 ColoredBoxMorph subclass: #CrossMorph
 	instanceVariableNames: ''

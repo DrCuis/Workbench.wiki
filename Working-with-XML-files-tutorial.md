@@ -23,9 +23,19 @@ Pharo
 ## Reading an XML file
 
 *https://wiki.squeak.org/squeak/6433*
+
+from the Squeak help XML tutorial
+````
+| doc |
+	doc := HTTPClient httpGetDocument: 'http://source.squeak.org/trunk/feed.rss'.
+	XMLDOMParser parseDocumentFrom: (ReadStream on: (doc content)).
+````
+
+
 ## Writing an XML file
 
 *https://wiki.squeak.org/squeak/6338*
 
 SVG construction example 2 - rect (rectangle) and text (XMLElement)
 *https://wiki.squeak.org/squeak/6438*
+

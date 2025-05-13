@@ -24,4 +24,5 @@ Hernan Morales Durand: blog
 
 *https://wiki.squeak.org/squeak/6338*
 
+SVG construction example 2 - rect (rectangle) and text (XMLElement)
 *https://wiki.squeak.org/squeak/6438*

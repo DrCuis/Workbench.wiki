@@ -9,8 +9,6 @@ XMLDOMParser
 Hernan Morales Durand: blog
 *https://80738163270632.blogspot.com/2015/02/pharo-smalltalk-scripts-part-1.html*
 
-Pharo
-*https://github.com/SquareBracketAssociates/Booklet-XML*
 
 ````
 (XMLDOMParser parseFileNamed: 'fao_country_names.xml') 
@@ -19,6 +17,8 @@ Pharo
     each localName = 'geographical_region' ].
 ````
 
+Pharo
+*https://github.com/SquareBracketAssociates/Booklet-XML*
 
 ## Reading an XML file
 

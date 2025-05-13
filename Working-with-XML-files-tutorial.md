@@ -23,3 +23,5 @@ Hernan Morales Durand: blog
 ## Writing an XML file
 
 *https://wiki.squeak.org/squeak/6338*
+
+*https://wiki.squeak.org/squeak/6438*

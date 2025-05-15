@@ -7,6 +7,7 @@ The documentation written here is Work-In-Progress - drafts.
 
 - [How_do_I_read_a_file_dragged_and_dropped_on_to_the_desktop](How_do_I_read_a_file_dragged_and_dropped_on_to_the_desktop)
 - [How_to_use_sound](How_to_use_sound)
+- [How_to_create_a_WAV_file_of_a_simple_melody](How_to_create_a_WAV_file_of_a_simple_melody)
 - [How_to_install_StyledText](How_to_install_StyledText)
 - [How-to write a custom Theme](Custom_Theme)
 - [How_to_create_a_new_Morph_class](How_to_create_a_new_Morph_class)

@@ -35,21 +35,25 @@ Multiple options:
 ## Descriptions
 
 ### -h
+Display this help message and quit
 
 ### -v
+Display the system information, containing the version and quit
 
 ### -q
+Just quit
 
 ### -e 
+Do not ignore exceptions, but open a Debugger.
 
-Do not ignore exceptions, but open a Debugger
+[See -d](#-d) option for more details
 
 ### -u
 
-At start-up, the latest Cuis updates will be installed. When using this option, you should first update your ``Cuis-Smalltalk-Dev``` repository with ``git pull``. An alternative is to execute ``./pullAllRepos.sh`` to additionally update the related Cuis repositories around.
+At start-up, the latest Cuis updates will be installed. When using this option, you should first update your `Cuis-Smalltalk-Dev` repository with `git pull`. An alternative is to execute `./pullAllRepos.sh` to additionally update the related Cuis repositories around.
 
 ### -r
-Install a Cuis package, a file with the ``.pck.st`` extension.
+Install a Cuis package, a file with the `.pck.st` extension.
 
 ```
 squeak Cuis.image -r SVG
@@ -61,14 +65,34 @@ squeak cuis.image -r SVGMorph
 Could not find code package file for [SVGMorph].
 Installation failed.
 ```
-Several packages can be installed, each one with its ``-r`` option:
+Several packages can be installed, each one with its `-r` option:
 ```
 squeak cuis.image -r Goodies -r Theme-Themes
 ```
 
 ### -d
 
-Write Smalltalk code to be executed
+Write Smalltalk code to be executed between double quote:
+
+```
+squeak cuis.image -d "Transcript logToStdout: true. 'Hello message to stdout' print"
+2025-05-15T11:31:21.101 process:40 47139 Hello message to stdout
+```
+
+When the Smalltalk code fails at execution timee, by default there is no notice from Cuis. In that circumstance add the `-e` option if a Debugger is desired:
+```
+squeak cuis.image -e -d "1/0"
+```
+
+With this `-d` option it is possible to pass information from the host to Cuis. In [Dr. Geo](http://gnu.org/s/dr-geo), to know about the home directory of the user, this option is added in Dr.Geo start-up script:
+```
+-d "Smalltalk at: #home put: '$HOME' asDirectoryEntry"
+```
+Then from Cuis, the information can be access:
+```smalltalk
+Smalltalk at: #home 
+=> /home/hilaire
+```
 
 ### -l
 

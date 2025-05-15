@@ -9,7 +9,7 @@ The documentation written here is Work-In-Progress - drafts.
 - [How_to_use_sound](How_to_use_sound)
 - [How_to_install_StyledText](How_to_install_StyledText)
 - [How-to write a custom Theme](Custom_Theme)
-- [How_to_create_a_new_Morph_class]
+- [How_to_create_a_new_Morph_class](How_to_create_a_new_Morph_class)
 
 ## References
 

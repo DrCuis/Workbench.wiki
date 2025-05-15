@@ -7,7 +7,7 @@ This technical document describes these options.
 
 This shell statement executed in a Cuis-Smalltalk-Dev directory:
 ```
-./CuisVM.app/Contents/Linux-x86_64/squeak ./CuisImage/Cuis7.3-7036.image -h
+/home/work/Cuis/Cuis-Smalltalk-Dev$ ./CuisVM.app/Contents/Linux-x86_64/squeak ./CuisImage/Cuis7.3-7036.image -h
 ```
 revealed the available options:
 ```
@@ -46,9 +46,29 @@ Do not ignore exceptions, but open a Debugger
 
 ### -u
 
+At start-up, the latest Cuis updates will be installed. When using this option, you should first update your ``Cuis-Smalltalk-Dev``` repository with ``git pull``. An alternative is to execute ``./pullAllRepos.sh`` to additionally update the related Cuis repositories around.
+
 ### -r
+Install a Cuis package, a file with the ``.pck.st`` extension.
+
+```
+squeak Cuis.image -r SVG
+```
+
+When the package is not found, Cuis quit with an error message in the console:
+```
+squeak cuis.image -r SVGMorph
+Could not find code package file for [SVGMorph].
+Installation failed.
+```
+Several packages can be installed, each one with its ``-r`` option:
+```
+squeak cuis.image -r Goodies -r Theme-Themes
+```
 
 ### -d
+
+Write Smalltalk code to be executed
 
 ### -l
 

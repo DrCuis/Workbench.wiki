@@ -84,7 +84,7 @@ When the Smalltalk code fails at execution timee, by default there is no notice 
 squeak cuis.image -e -d "1/0"
 ```
 
-With this `-d` option it is possible to pass information from the host to Cuis. In [Dr. Geo](http://gnu.org/s/dr-geo), to know about the home directory of the user, this option is added in Dr.Geo start-up script:
+With this `-d` option it is possible to pass information from the host to Cuis. In [Dr. Geo](http://gnu.org/s/dr-geo), to know about the home directory of the user, this option is added to the Dr.Geo start-up script:
 ```
 -d "Smalltalk at: #home put: '$HOME' asDirectoryEntry"
 ```

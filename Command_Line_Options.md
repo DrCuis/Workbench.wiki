@@ -6,11 +6,11 @@ This technical document describes these options.
 ## List of options
 
 This shell statement executed in a Cuis-Smalltalk-Dev directory:
-```bash
+```
 ./CuisVM.app/Contents/Linux-x86_64/squeak ./CuisImage/Cuis7.3-7036.image -h
 ```
 revealed the available options:
-```bash
+```
 Command line options:
   -h Display this help message and quit
   -v Display the system information, containing the version and quit

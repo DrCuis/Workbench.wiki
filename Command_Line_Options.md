@@ -79,7 +79,7 @@ squeak cuis.image -d "Transcript logToStdout: true. 'Hello message to stdout' pr
 2025-05-15T11:31:21.101 process:40 47139 Hello message to stdout
 ```
 
-When the Smalltalk code fails at execution timee, by default there is no notice from Cuis. In that circumstance add the `-e` option if a Debugger is desired:
+When the Smalltalk code fails at execution time, by default there is no notice from Cuis. In that circumstance add the `-e` option if a Debugger window is wished:
 ```
 squeak cuis.image -e -d "1/0"
 ```
@@ -88,7 +88,7 @@ With this `-d` option it is possible to pass information from the host to Cuis. 
 ```
 -d "Smalltalk at: #home put: '$HOME' asDirectoryEntry"
 ```
-Then from Cuis, the information can be access:
+Then from Cuis, the information can be accessed:
 ```smalltalk
 Smalltalk at: #home 
 => /home/hilaire

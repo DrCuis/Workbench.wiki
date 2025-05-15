@@ -31,3 +31,31 @@ Arguments for scripts, code files, packages (and <code>):
 Multiple options:
   any option can be passed multiple times
 ```
+
+## Descriptions
+
+### -h
+
+### -v
+
+### -q
+
+### -e 
+
+Do not ignore exceptions, but open a Debugger
+
+### -u
+
+### -r
+
+### -d
+
+### -l
+
+### -s
+
+### -ud
+
+### -udIsBase
+
+### --

@@ -7,7 +7,7 @@ This technical document describes these options.
 
 This shell statement executed in a Cuis-Smalltalk-Dev directory:
 ```
-/home/work/Cuis-Smalltalk-Dev$ ./CuisVM.app/Contents/Linux-x86_64/squeak ./CuisImage/Cuis7.3-7036.image -h
+Cuis-Smalltalk-Dev$ ./CuisVM.app/Contents/Linux-x86_64/squeak ./CuisImage/Cuis7.3-7036.image -h
 ```
 revealed the available options:
 ```

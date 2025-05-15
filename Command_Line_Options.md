@@ -46,7 +46,7 @@ Just quit
 ### -e 
 Do not ignore exceptions, but open a Debugger.
 
-[See -d](#-d) option for more details
+[See -d option](#-d) for more details
 
 ### -u
 

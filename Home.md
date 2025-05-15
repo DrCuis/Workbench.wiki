@@ -15,6 +15,10 @@ The documentation written here is Work-In-Progress - drafts.
 
 - [Description of the command line options when starting Cuis](Command_Line_Options)
 
+## Tutorial
+
+- [Exploring XML](Exploring XML)
+
 ## Notes
 
 Add material here to be moved to another place later ...

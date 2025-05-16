@@ -1,5 +1,13 @@
 Gathering of existing material ...
 
+## Origin
+https://wiki.squeak.org/squeak/2256
+4744YAXO – Duane Maxwell, Andres Valloud, Michael Rueger – 25 January 2002
+YAX is yet another XML parser.
+This version is an effort to further integrate the original yax version with the Exobox implementation. The original yax version already was based on some ideas in the Comanche tokenizer and the Exobox parser.
+The YAX homepage is at http://www.squeaklet.com/Yax/index.html.
+This change set includes a XMLParser with SAX and DOM support and a XMLWriter.
+
 ## Writing a XML file
 
 https://wiki.squeak.org/squeak/6338

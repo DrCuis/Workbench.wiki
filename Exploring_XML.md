@@ -28,6 +28,7 @@ Find another candidate.
 ## Pharo
 https://github.com/pharo-contributions/XML-XMLParser
 
+````
 |xmlString|
 xmlString := '<?xml version="1.0" encoding="UTF-8"?>
 <countries>
@@ -35,8 +36,11 @@ xmlString := '<?xml version="1.0" encoding="UTF-8"?>
   <country code="al" handle="albania" continent="europe" iso="8">Albania</country>
   <country code="dz" handle="algeria" continent="africa" iso="12">Algeria</country>
 </countries>'.
+````
 
 (XMLDOMParser parse: xmlString) document root nodes inspect
 
 Does not work, needs to be adapted.
 
+13 year old Pharo video
+https://www.youtube.com/watch?v=6q78hzawfGU

@@ -21,4 +21,22 @@ https://wiki.squeak.org/squeak/6342
 
 The file _fao_country_names.xml_ seems to be no longer available in XML, see https://data.apps.fao.org/catalog/dataset/country-names
 
-Find another candiate.
+Find another candidate.
+
+
+
+## Pharo
+https://github.com/pharo-contributions/XML-XMLParser
+
+|xmlString|
+xmlString := '<?xml version="1.0" encoding="UTF-8"?>
+<countries>
+  <country code="af" handle="afghanistan" continent="asia" iso="4">Afghanistan</country>
+  <country code="al" handle="albania" continent="europe" iso="8">Albania</country>
+  <country code="dz" handle="algeria" continent="africa" iso="12">Algeria</country>
+</countries>'.
+
+(XMLDOMParser parse: xmlString) document root nodes inspect
+
+Does not work, needs to be adapted.
+

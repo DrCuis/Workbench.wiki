@@ -8,6 +8,14 @@ https://wiki.squeak.org/squeak/6338
 
 https://wiki.squeak.org/squeak/6433
 
+## Erudite
+Lift out examples from Erudite
+https://github.com/Cuis-Smalltalk/Erudite
+
+https://raw.githubusercontent.com/Cuis-Smalltalk/Erudite/refs/heads/master/Examples/xmlbook3.xml
+Add the statement which reads this here
+
+
 ## FAO country names example
 
 https://wiki.squeak.org/squeak/6342

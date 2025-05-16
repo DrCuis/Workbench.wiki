@@ -1,12 +1,35 @@
 Gathering of existing material ...
 
-## Origin
+## Origin of the YAXO parser used in Cuis
 https://wiki.squeak.org/squeak/2256
 4744YAXO – Duane Maxwell, Andres Valloud, Michael Rueger – 25 January 2002
 YAX is yet another XML parser.
 This version is an effort to further integrate the original yax version with the Exobox implementation. The original yax version already was based on some ideas in the Comanche tokenizer and the Exobox parser.
 The YAX homepage is at http://www.squeaklet.com/Yax/index.html.
 This change set includes a XMLParser with SAX and DOM support and a XMLWriter.
+
+## What is XML?
+
+https://www.w3schools.com/xml/xml_whatis.asp
+
+
+````
+<note>
+  <to>Tove</to>
+  <from>Jani</from>
+  <heading>Reminder</heading>
+  <body>Don't forget me this weekend!</body>
+</note>
+````
+
+The XML above is quite self-descriptive:
+
+- It has sender information
+- It has receiver information
+- It has a heading
+- It has a message body
+
+But still, the XML above does not DO anything. XML is just information wrapped in tags.
 
 ## Installation
 

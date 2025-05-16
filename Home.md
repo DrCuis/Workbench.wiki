@@ -18,7 +18,7 @@ The documentation written here is Work-In-Progress - drafts.
 
 ## Tutorial
 
-- [Exploring XML](Exploring XML)
+- [Exploring XML](Exploring_XML)
 
 ## Notes
 

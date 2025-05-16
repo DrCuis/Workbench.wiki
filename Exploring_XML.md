@@ -8,6 +8,22 @@ This version is an effort to further integrate the original yax version with the
 The YAX homepage is at http://www.squeaklet.com/Yax/index.html.
 This change set includes a XMLParser with SAX and DOM support and a XMLWriter.
 
+## Installation
+
+````
+Feature require: 'YAXO'
+````
+
+example
+````
+XMLDOMParser addressBookXMLWithDTD
+````
+
+````
+XMLDOMParser  parseDocumentFrom: XMLTokenizer addressBookXMLWithDTD readStream
+````
+
+
 ## Writing a XML file
 
 https://wiki.squeak.org/squeak/6338
@@ -54,9 +70,13 @@ xmlString := '<?xml version="1.0" encoding="UTF-8"?>
 </countries>'.
 ````
 
-(XMLDOMParser parse: xmlString) document root nodes inspect
+"(XMLDOMParser parse: xmlString) document root nodes inspect
 
-Does not work, needs to be adapted.
+Does not work, needs to be adapted."
+
+
+XMLDOMParser  parseDocumentFrom: XMLTokenizer xmlString readStream
+
 
 13 year old Pharo video
 https://www.youtube.com/watch?v=6q78hzawfGU

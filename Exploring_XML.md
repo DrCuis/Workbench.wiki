@@ -12,6 +12,9 @@ This version is an effort to further integrate the original yax version with the
 The YAX homepage is at http://www.squeaklet.com/Yax/index.html.
 This change set includes a XMLParser with SAX and DOM support and a XMLWriter.
 
+Introduction
+https://wiki.squeak.org/squeak/1407
+
 ## What is XML?
 
 https://www.w3schools.com/xml/xml_whatis.asp

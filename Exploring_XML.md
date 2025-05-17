@@ -177,4 +177,8 @@ https://abcnotation.com/getResource/downloads/code_/mary-had-a-little-lamb.xml?a
 https://musescore.com/user/34504790/scores/6127202
 Clicking the download button offers to download it in MusicXML.
 
+https://abcnotation.com/tunePage?a=trillian.mit.edu/~jc/music/abc/mirror/back.numachi.com/Frere_Jacques/0000
+MusicXML
+https://abcnotation.com/getResource/downloads/code_/frere-jacques.xml?a=back.numachi.com:8000/dtrad/abc_dtrad.tar.gz/abc_dtrad/FRERJACQ/0000
+
 Next thing to do: Read the MusicXML file, access the tune and play it.

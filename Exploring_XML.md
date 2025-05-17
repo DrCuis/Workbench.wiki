@@ -162,3 +162,16 @@ xmlString :=
 
 XMLDOMParser  parseDocumentFrom: xmlString readStream
 ````
+
+## Exploring MusicXML
+
+Tune: Mary had a little lamb
+
+ABC notation
+https://abcnotation.com/tunePage?a=trillian.mit.edu/~jc/music/abc/mirror/musicaviva.com/england/mary-had-a-little-lamb-f/0000
+
+MusicXML notation
+
+https://abcnotation.com/getResource/downloads/code_/mary-had-a-little-lamb.xml?a=trillian.mit.edu/~jc/music/abc/mirror/musicaviva.com/england/mary-had-a-little-lamb-f/0000
+
+Next thing to do: Read the MusicXML file, access the tune and play it.

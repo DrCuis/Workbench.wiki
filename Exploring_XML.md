@@ -118,7 +118,8 @@ https://www.youtube.com/watch?v=6q78hzawfGU
 "Hello World" program in MusicXML
 
 ````
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+XMLDOMParser  parseDocumentFrom: 
+'<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE score-partwise PUBLIC
     "-//Recordare//DTD MusicXML 4.0 Partwise//EN"
     "http://www.musicxml.org/dtds/partwise.dtd">
@@ -154,5 +155,5 @@ https://www.youtube.com/watch?v=6q78hzawfGU
       </note>
     </measure>
   </part>
-</score-partwise>
+</score-partwise>'
 ````

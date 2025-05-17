@@ -174,4 +174,7 @@ MusicXML notation
 
 https://abcnotation.com/getResource/downloads/code_/mary-had-a-little-lamb.xml?a=trillian.mit.edu/~jc/music/abc/mirror/musicaviva.com/england/mary-had-a-little-lamb-f/0000
 
+https://musescore.com/user/34504790/scores/6127202
+Clicking the download button offers to download it in MusicXML.
+
 Next thing to do: Read the MusicXML file, access the tune and play it.

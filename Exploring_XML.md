@@ -118,7 +118,7 @@ https://www.youtube.com/watch?v=6q78hzawfGU
 "Hello World" program in MusicXML
 
 ````
-XMLDOMParser  parseDocumentFrom: 
+xmlString := 
 '<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE score-partwise PUBLIC
     "-//Recordare//DTD MusicXML 4.0 Partwise//EN"
@@ -155,5 +155,7 @@ XMLDOMParser  parseDocumentFrom:
       </note>
     </measure>
   </part>
-</score-partwise>'
+</score-partwise>'.
+
+XMLDOMParser  parseDocumentFrom: xmlString readStream
 ````

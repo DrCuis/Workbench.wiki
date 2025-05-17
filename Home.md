@@ -22,3 +22,11 @@ The documentation written here is Work-In-Progress - drafts.
 ## Notes
 
 Add material here to be moved to another place later ...
+
+### How do I retrieve the contents of a web page in Cuis?
+
+Use the WebClient package:
+
+````
+(WebClient httpGet: 'http://www.cuis-smalltalk.org/') content 
+````

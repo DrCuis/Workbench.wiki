@@ -5,7 +5,10 @@ The main purpose of XML is [serialization](https://en.wikipedia.org/wiki/Seriali
 Gathering of existing material ...
 
 ## Origin of the YAXO parser used in Cuis
+YAXO was first introduced in Squeak 3.3.
+
 https://wiki.squeak.org/squeak/2256
+
 4744YAXO – Duane Maxwell, Andres Valloud, Michael Rueger – 25 January 2002
 YAX is yet another XML parser.
 This version is an effort to further integrate the original yax version with the Exobox implementation. The original yax version already was based on some ideas in the Comanche tokenizer and the Exobox parser.

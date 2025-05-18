@@ -4,7 +4,7 @@ This is a scratchpad area to develop articles and documents which will later be 
 
 You do not necessarily need to use this wiki. You may also contribute directly to one of the repositories which you see when going to https://github.com/DrCuis/
 
-So the documentation written here is Work-In-Progress - drafts.
+So the documentation written here are notes about a specific topic you are interested in and and Work-In-Progress for developing documents: drafts. That is the wiki is a "scratchpad" area.
 
 ## How-to guides
 

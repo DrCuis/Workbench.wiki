@@ -1,10 +1,12 @@
 Welcome to the Workbench wiki!
 
-This is a scratchpad area to develop articles and documents which will later be moved to the workbench repository. And from there when the documents is finished to one of the other 10 repositories under DrCuis. The document will go into maintenance mode (i.e. direct edit in the target repository and/or pull requests). The wiki article content also be deleted and replaced with a link to the place where the document has been placed. It is encouraged that the documents are signed.
+This is a scratchpad area to develop articles and documents which will later be moved to the workbench repository. And from there when the documents is finished to one of the other 10 repositories under DrCuis. The document will go into maintenance mode (i.e. direct edit in the target repository and/or pull requests). The wiki article content should then be deleted and replaced with a link to the place where the document has been placed. It is encouraged that the documents are signed.
+
+So the documentation written here are notes about specific topics you are interested in and and work-in-progress for developing documents. The documents here are drafts.
 
 You do not necessarily need to use this wiki. You may also contribute directly to one of the repositories which you see when going to https://github.com/DrCuis/
 
-So the documentation written here are notes about a specific topic you are interested in and and Work-In-Progress for developing documents: drafts. That is the wiki is a "scratchpad" area.
+But using this wiki might facilitate the development of documentation. There is actually a lot of information scattered on the internet which just needs to be pulled together and adapted. 
 
 ## How-to guides
 

@@ -100,6 +100,18 @@ Smalltalk at: #home
 
 ### -ud
 
+This option changes the user base directory. It is used in several
+circumstances in the Cuis-Smalltalk system to install sub-folders or files:
+
+- **ChangeSets.** To save new ChangeSets
+- **Packages.**: To save new code packages
+- **UserChanges.** To store user changes to the Smalltalk image
+- **FileOuts.** To save filed out code (method, class, code category)
+- **Logs.** The place to log on file when the Cuis-Smalltalk system is
+  instructed to do so
+- **UserPrefs.txt.** To save user preferences in the system
+
+
 ### -udIsBase
 
 ### --

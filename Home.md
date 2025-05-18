@@ -14,6 +14,7 @@ The documentation written here is Work-In-Progress - drafts.
 ## References
 
 - [Description of the command line options when starting Cuis](Command_Line_Options)
+- [Description of the Cuis start-up sequence](Cuis_Startup_Sequence)
 
 ## Tutorial
 

@@ -10,6 +10,7 @@ The documentation written here is Work-In-Progress - drafts.
 - [How_to_create_a_WAV_file_of_a_simple_melody](How_to_create_a_WAV_file_of_a_simple_melody)
 - [How_to_install_StyledText](How_to_install_StyledText)
 - [How_to_create_a_new_Morph_class](How_to_create_a_new_Morph_class)
+- [How-to make a Cuis application multi-user](How_to_multi_user)
 
 ## References
 

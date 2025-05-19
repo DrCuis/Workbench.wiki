@@ -101,6 +101,8 @@ Find another candidate.
 
 
 ## Pharo
+
+From Pharo examples
 https://github.com/pharo-contributions/XML-XMLParser
 
 ````
@@ -113,9 +115,7 @@ xmlString := '<?xml version="1.0" encoding="UTF-8"?>
 </countries>'.
 ````
 
-"(XMLDOMParser parse: xmlString) document root nodes inspect  Does not work, needs to be adapted.
-
-"correct for Cuis"
+"adapted for Cuis"
 ````
 XMLDOMParser  parseDocumentFrom: xmlString readStream
 ````

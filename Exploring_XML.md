@@ -64,6 +64,14 @@ https://wiki.squeak.org/squeak/6338
 
 https://wiki.squeak.org/squeak/6342
 
+## Accessing the topElement element
+
+Cuis has ``xmlDocument topElement ``
+while Squeak has #root.
+But that refers just to #topElement
+https://wiki.squeak.org/squeak/6439
+
+
 ## Squeak tutorial 
 Squeak has an XML tutorial which explains how to access information in a rss page.
 ````

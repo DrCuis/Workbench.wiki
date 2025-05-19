@@ -35,5 +35,6 @@ Add material here to be moved to another place later ...
 Use the WebClient package:
 
 ````
+Feature require: 'Webclient'.
 (WebClient httpGet: 'http://www.cuis-smalltalk.org/') content 
 ````

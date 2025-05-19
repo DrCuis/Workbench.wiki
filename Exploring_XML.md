@@ -128,7 +128,8 @@ XMLDOMParser  parseDocumentFrom: xmlString readStream
 ````
 
 The Cuis YAXO version does not have the Pharo XPath access.
-Find out more from the Pharo XPath booklet.
+That is however in a separate Library: https://github.com/pharo-contributions/XML-XPath
+For more see the Pharo XPath booklet.
 
 13 year old Pharo video
 https://www.youtube.com/watch?v=6q78hzawfGU

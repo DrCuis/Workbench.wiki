@@ -65,6 +65,16 @@ https://wiki.squeak.org/squeak/6338
 
 https://wiki.squeak.org/squeak/6433
 
+## Squeak tutorial 
+Squeak has an XML tutorial which explains how to access information in a rss page.
+````
+doc := HTTPClient httpGetDocument: 'http://source.squeak.org/trunk/feed.rss'.
+	XMLDOMParser parseDocumentFrom: (ReadStream on: (doc content)).
+````
+for more see Squeak 6.0.
+adapt it for Cuis; probably not much.
+
+
 ## Erudite
 Lift out examples from Erudite
 https://github.com/Cuis-Smalltalk/Erudite

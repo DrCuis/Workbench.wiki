@@ -67,7 +67,7 @@ https://wiki.squeak.org/squeak/6342
 ## Accessing the topElement element
 
 Cuis has ``xmlDocument topElement ``
-while Squeak has #root.
+while Squeak and Pharo have #root.
 But that refers just to #topElement
 https://wiki.squeak.org/squeak/6439
 

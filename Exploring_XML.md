@@ -191,4 +191,84 @@ https://abcnotation.com/tunePage?a=trillian.mit.edu/~jc/music/abc/mirror/back.nu
 MusicXML
 https://abcnotation.com/getResource/downloads/code_/frere-jacques.xml?a=back.numachi.com:8000/dtrad/abc_dtrad.tar.gz/abc_dtrad/FRERJACQ/0000
 
+## Exercise: expore DrGeo XML reading and writing code
+Download current DrGeo
+Desktop menu -> Tools -> SystemBrowser
+
+Creation of an XMLElement (taken from class side)
+
+````
+XMLNodeWithElements subclass: #XMLElement
+	instanceVariableNames: 'name contents attributes'
+	classVariableNames: ''
+	poolDictionaries: ''
+	category: 'YAXO'
+````
+
+Go to 
+XMLElement 
+in the class Browser, class side
+
+Click on method 
+named: aString attributes: attributeList
+Go for senders of it.
+
+You will find for example how an XMLElement is constructed to write out a rectangle as SVG
+
+````
+DrGSvgCanvas
+rectangle: rect
+	| rectNode |
+	rectNode := XMLElement 
+		named: #rect 
+		attributes: {
+			#x -> rect topLeft x asString . #y -> rect topLeft y asString .
+			#width -> rect width asString . #height -> rect height asString } asDictionary.
+	^ rectNode
+````
+
+And then this #rectangle: method is called by DrGSvgCanvas #fillRectangle:color:
+````
+fillRectangle: rect color: fillColor
+	| rectNode |
+	rectNode := self rectangle: rect.
+	self styleOf: rectNode StrokeWidth: nil color: nil fillColor: fillColor.
+	svgTree addElement: rectNode
+````
+
+
+More attributes are filled in for example
+
+DrSvgCanvas
+
+````
+styleOf: element StrokeWidth: strokeWidth color: strokeColor strokeDashArray: sda strokeDashArrayOffset: sdao fillColor: fillColor
+"
+	Apply style to a given element (node) 
+"
+	strokeWidth ifNotNil: [element attributeAt: #'stroke-width' put: strokeWidth asString].
+	strokeColor ifNotNil: [		element attributeAt: #stroke put: 
+		(strokeColor isTransparent ifTrue: ['transparent'] ifFalse:		strokeColor hexHtml)].
+	sda ifNotNil: [
+		element 
+			attributeAt: #'stroke-dasharray' 
+			put: (String streamContents: [:s | sda do: [:e | s store: e] separatedBy: [ s space]])].
+	sdao ifNotNil: [element attributeAt: #'stroke-dashoffset' put: sdao asString].
+	fillColor 
+		ifNotNil: [
+			element attributeAt: #fill put: fillColor hexHtml.
+			fillColor isOpaque ifFalse: [element attributeAt: #'fill-opacity' put: fillColor alpha asString] ]
+		ifNil: [element attributeAt: #fill put: 'none']
+
+````
+
+
+pathNode := XMLElement named: #path.
+
+Explore classes:
+
+DrGeoXML
+DrGSvgCanvas
+
+## Next
 Next thing to do: Read the MusicXML file, access the tune and play it.

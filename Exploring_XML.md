@@ -63,7 +63,7 @@ https://wiki.squeak.org/squeak/6338
 
 ## Reading a XML file
 
-https://wiki.squeak.org/squeak/6433
+https://wiki.squeak.org/squeak/6342
 
 ## Squeak tutorial 
 Squeak has an XML tutorial which explains how to access information in a rss page.

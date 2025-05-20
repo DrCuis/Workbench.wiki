@@ -1,4 +1,5 @@
-It seems that working with XML files is the same in Cuis, Squeak and Pharo.
+Material collection
+It seems that working with XML files is more or less the same in Cuis, Squeak and Pharo.
 
 *https://wiki.squeak.org/squeak/505*
 
@@ -17,8 +18,18 @@ Hernan Morales Durand: blog
     each localName = 'geographical_region' ].
 ````
 
+Note that #parseFileNamed: is Pharo specific.
+
 Pharo
 *https://github.com/SquareBracketAssociates/Booklet-XML*
+
+https://archive.org/details/St4u202XmlParsingInPharo
+https://books.pharo.org/booklet-Scraping/html/scrapingbook.html
+
+## A third type of parser besides XMLDOM and SAX: XMLPullParser
+https://github.com/SquareBracketAssociates/Booklet-XML/blob/master/Chapters/XMLPullParser.md
+(not implemented in Cuis)
+
 
 ## Reading an XML file
 

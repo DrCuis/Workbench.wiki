@@ -17,6 +17,10 @@ This change set includes a XMLParser with SAX and DOM support and a XMLWriter.
 Introduction
 https://wiki.squeak.org/squeak/1407
 
+## Two types of parsers
+https://wiki.squeak.org/squeak/505
+SAX and XML DOM
+
 ## What is XML?
 
 https://www.w3schools.com/xml/xml_whatis.asp

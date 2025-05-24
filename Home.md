@@ -20,7 +20,7 @@ But using this wiki might facilitate the development of documentation. There is 
 ## References
 
 - [Description of the command line options when starting Cuis](Command_Line_Options)
-- [Description of the Cuis start-up sequence](Cuis_Startup_Sequence)
+- [Description of the Cuis start-up sequence](Cuis_Launching_Procedure)
 
 ## Tutorial
 

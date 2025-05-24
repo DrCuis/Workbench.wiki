@@ -1,7 +1,3 @@
-XML = Extensible Markup Language
-
-The main purpose of XML is [serialization](https://en.wikipedia.org/wiki/Serialization), i.e. storing, transmitting, and reconstructing arbitrary data.
-
 Gathering of existing material ...
 
 ## Origin of the YAXO parser used in Cuis

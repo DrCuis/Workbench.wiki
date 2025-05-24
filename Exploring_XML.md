@@ -5,6 +5,10 @@ Introduction
 https://wiki.squeak.org/squeak/1407
 
 
+XML types
+- free definition of tags
+- standards based on XML for example [SVG](https://www.w3.org/Graphics/SVG/) and [MusicXML](https://www.w3.org/2021/06/musicxml40/)
+
 example
 ````
 XMLDOMParser addressBookXMLWithDTD

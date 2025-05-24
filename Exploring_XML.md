@@ -1,50 +1,9 @@
 Gathering of existing material ...
-
-## Origin of the YAXO parser used in Cuis
-YAXO was first introduced in Squeak 3.3.
-
-https://wiki.squeak.org/squeak/2256
-
-4744YAXO – Duane Maxwell, Andres Valloud, Michael Rueger – 25 January 2002
-YAX is yet another XML parser.
-This version is an effort to further integrate the original yax version with the Exobox implementation. The original yax version already was based on some ideas in the Comanche tokenizer and the Exobox parser.
-This change set includes a XMLParser with SAX and DOM support and a XMLWriter.
+to be moved to the tutorial.
 
 Introduction
 https://wiki.squeak.org/squeak/1407
 
-## Two types of parsers
-https://wiki.squeak.org/squeak/505
-SAX and XML DOM
-
-## What is XML?
-
-https://www.w3schools.com/xml/xml_whatis.asp
-
-
-````
-<note>
-  <to>Tove</to>
-  <from>Jani</from>
-  <heading>Reminder</heading>
-  <body>Don't forget me this weekend!</body>
-</note>
-````
-
-The XML above is quite self-descriptive:
-
-- It has sender information
-- It has receiver information
-- It has a heading
-- It has a message body
-
-But still, the XML above does not DO anything. XML is just information wrapped in tags.
-
-## Installation
-
-````
-Feature require: 'YAXO'
-````
 
 example
 ````
@@ -55,10 +14,6 @@ XMLDOMParser addressBookXMLWithDTD
 XMLDOMParser  parseDocumentFrom: XMLTokenizer addressBookXMLWithDTD readStream
 ````
 
-
-## Writing a XML file
-
-https://wiki.squeak.org/squeak/6338
 
 ## Reading a XML file
 
@@ -103,7 +58,7 @@ https://wiki.squeak.org/squeak/6342
 
 The file _fao_country_names.xml_ seems to be no longer available in XML, see https://data.apps.fao.org/catalog/dataset/country-names
 
-Find another candidate.
+Find another example which uses allElementsSelect:
 
 
 
@@ -153,4 +108,4 @@ MusicXML
 https://abcnotation.com/getResource/downloads/code_/frere-jacques.xml?a=back.numachi.com:8000/dtrad/abc_dtrad.tar.gz/abc_dtrad/FRERJACQ/0000
 
 ## Next
-Next thing to do: Read the MusicXML file, access the tune and play it.
+Next thing to do: Finalize the MusicXML example Frere Jacques : play it with correct duration.

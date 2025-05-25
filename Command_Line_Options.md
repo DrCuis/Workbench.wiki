@@ -1,4 +1,6 @@
 # Command line options
+*By Hilaire Fernandes*
+
 The Open Smalltalk Virtual Machine has command line options interpreted at its own C level, Cuis has also its own command line options interpreted at the Cuis Smalltalk image level, therefore accessible to the Smalltalk developer.
 
 This technical document describes these options.

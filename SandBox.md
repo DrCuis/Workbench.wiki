@@ -17,7 +17,7 @@ class RotateCommand{
    degrees:()
    rotateBy:()
 }
-class zoomOutCommand {
+class ZoomOutCommand {
    cacheForm
 }
 
@@ -41,7 +41,7 @@ Command <|-- RotateCommand
 Command <|-- ZoomInCommand
 Command <|-- ZoomOutCommand
 
-AppCommandStack --> "0..n" AppCommand
-AppCommandManager --> "1" AppCommandStack
+CommandStack --> "0..n" Command
+CommandManager --> "1" CommandStack
 
 ```

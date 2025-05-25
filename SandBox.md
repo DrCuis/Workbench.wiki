@@ -6,20 +6,23 @@
       hideEmptyMembersBox: true
 ---
 classDiagram
-class AppCommand{
+class Command{
    presenter
    execute()
    unexecute()
 }
 
-class AppRotateCommand{
+class RotateCommand{
    degrees
    degrees:()
    rotateBy:()
 }
+class zoomOutCommand {
+   cacheForm
+}
 
-class AppCommandStack~ReadWriteStream~
-class AppCommandManager {
+class CommandStack~ReadWriteStream~
+class CommandManager {
    stack
    presenter
    undo()
@@ -32,11 +35,11 @@ class AppCommandManager {
    zoomOut()
 }
 
-AppCommand <|-- AppFlipHCommand
-AppCommand <|-- AppFlipVCommand
-AppCommand <|-- AppRotateCommand
-AppCommand <|-- AppZoomInCommand
-AppCommand <|-- AppZoomOutCommand
+Command <|-- FlipHCommand
+Command <|-- FlipVCommand
+Command <|-- RotateCommand
+Command <|-- ZoomInCommand
+Command <|-- ZoomOutCommand
 
 AppCommandStack --> "0..n" AppCommand
 AppCommandManager --> "1" AppCommandStack

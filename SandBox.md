@@ -14,11 +14,7 @@ class DrGFactory{
    indexOf:()
 }
 
-class DrGMacroFactory{
-   degrees
-   degrees:()
-   rotateBy:()
-}
+class DrGMacroFactory
 class DrGMathItemFactory 
 
 DrGFactory <|-- DrGMathItemFactory

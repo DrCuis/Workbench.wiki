@@ -19,9 +19,7 @@ class DrGMacroFactory{
    degrees:()
    rotateBy:()
 }
-class DrGMathItemFactory {
-   cacheForm
-}
+class DrGMathItemFactory 
 
 DrGFactory <|-- DrGMathItemFactory
 DrGFactory <|-- DrGMacroFactory

@@ -21,6 +21,7 @@ But using this wiki might facilitate the development of documentation. There is 
 
 - [Description of the command line options when starting Cuis](Command_Line_Options)
 - [Description of the Cuis launching procedure](Cuis_Launching_Procedure)
+- [Description of Morphic canvas hierarchy](Morphic_Canvas_Hierarchy)
 
 ## Tutorial
 

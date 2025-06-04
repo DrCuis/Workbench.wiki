@@ -119,4 +119,4 @@ squeak cuis.image -ud "~/.config/myCuisApp"
 
 ### -udIsBase
 
-This option sets the user base directory to be the same as the Cuis base directory,
+This option sets the user base directory to be the same as the Cuis base directory.

@@ -17,12 +17,12 @@ Command line options:
   -h Display this help message and quit
   -v Display the system information, containing the version and quit
   -q Just quit
-  -e Do not ignore exceptions, but open a Debugger
-  -u Install updates from CoreUpdates directory
-  -r <feature> Require <feature>
-  -d <code> Evaluate <code>
-  -l <codeFile> Load e.g. file in <codeFile>
-  -s <scriptFile> Evaluate code in <scriptFile>
+  -e Do not ignore exceptions during startup, but open a Debugger
+  -u Install available updates from CoreUpdates directory
+  -r <feature> Require <feature>. Find and install a Cuis package file supplying it.
+  -d <code> Evaluate code. <code> must be a valid Smalltalk expression in double quotes. (No comments allowed)
+  -s <scriptFile> The file must contain a valid Smalltalk expression. Compile and evaluate it.
+  -l <codeFile> File in Smalltalk code. The file must be a valid ChangeSet file.
   -ud <directory> Set User Directory to be <directory>
   -udIsBase Set User Directory to be Cuis Base directory
   -- end of options; stop processing options
@@ -46,7 +46,7 @@ Display the system information, containing the version and quit
 Just quit
 
 ### -e 
-Do not ignore exceptions, but open a Debugger.
+If any errors occur during startup, instead of trying to continue silently, open a Debugger.
 
 [See -d option](#-d) for more details
 
@@ -55,7 +55,7 @@ Do not ignore exceptions, but open a Debugger.
 At start-up, the latest Cuis updates will be installed. When using this option, you should first update your `Cuis-Smalltalk-Dev` repository with `git pull`. An alternative is to execute `./pullAllRepos.sh` to additionally update the related Cuis repositories around.
 
 ### -r
-Install a Cuis package, a file with the `.pck.st` extension.
+Find and Install a Cuis package for requested feature name, a file with the `.pck.st` extension.
 
 ```
 squeak Cuis.image -r SVG
@@ -74,7 +74,7 @@ squeak cuis.image -r Goodies -r Theme-Themes
 
 ### -d
 
-Write Smalltalk code to be executed between double quote:
+Write Smalltalk code to be executed between double quotes:
 
 ```
 squeak cuis.image -d "Transcript logToStdout: true. 'Hello message to stdout' print"
@@ -96,9 +96,13 @@ Smalltalk at: #home
 => /home/hilaire
 ```
 
+### -s
+
+Compile and evaluate a Smalltalk expression. Similar to -d, but the code must be in a file, and the argument is the file name.
+
 ### -l
 
-### -s
+File in a Smalltalk Change Set code file
 
 ### -ud
 

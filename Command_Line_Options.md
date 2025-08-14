@@ -7,7 +7,7 @@ This technical document describes these options.
 
 ## List of options
 
-This shell statement executed in a Cuis-Smalltalk-Dev directory:
+This shell statement executed in a Cuis-Smalltalk-Dev directory on an x64 Linux system (the VM invocation varies with the platform, below it is abbreviated as CuisVM):
 ```
 Cuis-Smalltalk-Dev$ ./CuisVM.app/Contents/Linux-x86_64/squeak ./CuisImage/Cuis7.3-7036.image -h
 ```
@@ -58,12 +58,12 @@ At start-up, the latest Cuis updates will be installed. When using this option, 
 Find and Install a Cuis package for requested feature name, a file with the `.pck.st` extension.
 
 ```
-squeak Cuis.image -r SVG
+CuisVM Cuis.image -r SVG
 ```
 
 When the package is not found, Cuis quit with an error message in the console:
 ```
-squeak cuis.image -r SVGMorph
+CuisVM cuis.image -r SVGMorph
 Could not find code package file for [SVGMorph].
 Installation failed.
 ```
@@ -77,13 +77,13 @@ squeak cuis.image -r Goodies -r Theme-Themes
 Write Smalltalk code to be executed between double quotes:
 
 ```
-squeak cuis.image -d "Transcript logToStdout: true. 'Hello message to stdout' print"
+CuisVM cuis.image -d "Transcript logToStdout: true. 'Hello message to stdout' print"
 2025-05-15T11:31:21.101 process:40 47139 Hello message to stdout
 ```
 
 When the Smalltalk code fails at execution time, by default there is no notice from Cuis. In that circumstance add the `-e` option if a Debugger window is wished:
 ```
-squeak cuis.image -e -d "1/0"
+CuisVM cuis.image -e -d "1/0"
 ```
 
 With this `-d` option it is possible to pass information from the host to Cuis. In [Dr. Geo](http://gnu.org/s/dr-geo), to know about the home directory of the user, this option is added to the Dr.Geo start-up script:
@@ -101,7 +101,7 @@ Smalltalk at: #home
 Compile and evaluate a Smalltalk expression. Similar to -d, but the code must be in a file, and the argument is the file name.
 
 ```
-squeak cuis.image -s setUpEnvironment.st
+CuisVM cuis.image -s setUpEnvironment.st
 ```
 
 ### -l
@@ -109,7 +109,7 @@ squeak cuis.image -s setUpEnvironment.st
 File in a Smalltalk Change Set code file
 
 ```
-squeak cuis.image -l codePatches.cs.st
+CuisVM cuis.image -l codePatches.cs.st
 ```
 
 ### -ud
@@ -126,7 +126,7 @@ circumstances in the Cuis-Smalltalk system to install sub-folders or files:
 - **UserPrefs.txt.** To save user preferences in the system
 
 ```
-squeak cuis.image -ud "~/.config/myCuisApp"
+CuisVM cuis.image -ud "~/.config/myCuisApp"
 ```
 
 ### -udIsBase

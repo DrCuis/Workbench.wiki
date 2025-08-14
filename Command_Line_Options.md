@@ -100,9 +100,17 @@ Smalltalk at: #home
 
 Compile and evaluate a Smalltalk expression. Similar to -d, but the code must be in a file, and the argument is the file name.
 
+```
+squeak cuis.image -s setUpEnvironment.st
+```
+
 ### -l
 
 File in a Smalltalk Change Set code file
+
+```
+squeak cuis.image -l codePatches.cs.st
+```
 
 ### -ud
 

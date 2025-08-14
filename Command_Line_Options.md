@@ -20,7 +20,7 @@ Command line options:
   -e Do not ignore exceptions during startup, but open a Debugger
   -u Install available updates from CoreUpdates directory
   -r <feature> Require <feature>. Find and install a Cuis package file supplying it.
-  -d <code> Evaluate code. <code> must be a valid Smalltalk expression in double quotes. (No comments allowed)
+  -d <code> Evaluate code. <code> must be a Smalltalk expression in double quotes. (No comments allowed)
   -s <scriptFile> The file must contain a valid Smalltalk expression. Compile and evaluate it.
   -l <codeFile> File in Smalltalk code. The file must be a valid ChangeSet file.
   -ud <directory> Set User Directory to be <directory>

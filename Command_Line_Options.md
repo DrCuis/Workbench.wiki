@@ -69,7 +69,7 @@ Installation failed.
 ```
 Several packages can be installed, each one with its `-r` option:
 ```
-squeak cuis.image -r Goodies -r Theme-Themes
+CuisVM cuis.image -r Goodies -r Theme-Themes
 ```
 
 ### -d

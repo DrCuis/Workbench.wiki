@@ -104,6 +104,8 @@ Compile and evaluate a Smalltalk expression. Similar to -d, but the code must be
 CuisVM cuis.image -s setUpEnvironment.st
 ```
 
+See also the chapter [Daily Workflow](https://drcuis.github.io/TheCuisBook/Daily-Workflow.html) in _The Cuis Book_.
+
 ### -l
 
 File in a Smalltalk Change Set code file

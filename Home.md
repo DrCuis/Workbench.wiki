@@ -10,7 +10,7 @@ But using this wiki might facilitate the development of documentation. There is 
 
 ## Documentation Challenges
 Topics to work collaboratively, online, at documentation some important facet of Cuis
-- (Compression)
+- [Compression](Compression)
 
 ## How-to guides
 

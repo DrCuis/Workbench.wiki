@@ -8,6 +8,10 @@ You do not necessarily need to use this wiki. You may also contribute directly t
 
 But using this wiki might facilitate the development of documentation. There is actually a lot of information scattered on the internet which just needs to be pulled together and adapted. 
 
+## Documentation Challenges
+Topics to work collaboratively, online, at documentation some important facet of Cuis
+- (Compression)
+
 ## How-to guides
 
 - [How_do_I_read_a_file_dragged_and_dropped_on_to_the_desktop](How_do_I_read_a_file_dragged_and_dropped_on_to_the_desktop)

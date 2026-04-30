@@ -61,9 +61,15 @@ To change the value of a preference, you can do it from its instance:
 (Preferences instanceAt: #pointer) value
 => #touch
 ```
-Or more easily from its ``PreferenceSet``:
-``smalltalk
+Beware that the Preference system only loosely enforce type. The following will not raise an error:
+```smalltalk
+(Preferences instanceAt: #pointer) value: #trackpad
+```
+#trackpad was not an option among the type #(#touch #mouse).
 
-``
+A preference may be changed directly from the its ``PreferenceSet``:
+```smalltalk
+Preferences name: #pointer category: #system value: #mouse
+```
 
 ## Application Preferences

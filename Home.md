@@ -24,7 +24,6 @@ Topics to work collaboratively, online, at documentation some important facet of
 ## References
 
 - [Description of the Cuis launching procedure](Cuis_Launching_Procedure)
-- [Description of Morphic canvas hierarchy](Morphic_Canvas_Hierarchy)
 
 ## Tutorial
 

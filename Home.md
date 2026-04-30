@@ -24,7 +24,7 @@ Topics to work collaboratively, online, at documentation some important facet of
 ## References
 
 - [Description of the Cuis launching procedure](Cuis_Launching_Procedure)
-
+- [The Preferences system](Preference_system)
 ## Tutorial
 
 - [Exploring XML](Exploring_XML)

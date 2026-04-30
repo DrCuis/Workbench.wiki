@@ -23,5 +23,47 @@ Preferences allPreferences
 There are various types of preference as Boolean, BlockClosure, numbers, Array (the preference can hold several values, example #messageCategoryAnnotations) and a value taken from a list (#pointer preference).
 
 ## Playing with the Preferences
+To interrogate a preferences, you need to know its symbols, Inspect [Ctrl]-i `Preferences allPreferences` to have the full list of the Cuis-Smalltalk system preferences. This is what does the World menu entry 'Preferences>All preferences...'
+
+To read the value a preferences:
+```smalltalk
+Preferences at: #soundQuickStart
+=> false
+Preferences at: #defaultAuthorName
+=> Hilaire Fernandes
+Preferences at: #messageCategoryAnnotations 
+=> #(#messagesCount #messageSendsCount)
+Preferences at: #pointer 
+=> #mouse
+```
+You can also request a ``Preference`` instance:
+```smalltalk
+Preferences instanceAt: #pointer
+=> Preference (#pointer = #(#touch #mouse)::#mouse) .
+```
+Refer to the ``Preference`` class to discover what you can do with such instance:
+``smalltalk
+(Preferences instanceAt: #pointer) value
+=> #mouse
+(Preferences instanceAt: #pointer) type
+=> #(#touch #mouse)
+(Preferences instanceAt: #pointer) category
+=> #system
+``
+Preferences are grouped in categories, but honestly, it is not very important:
+```smalltalk
+Preferences categories 
+=> #(#font #gui #programming #system)
+```
+To change the value of a preference, you can do it from its instance:
+```smalltalk
+(Preferences instanceAt: #pointer) value: #touch
+(Preferences instanceAt: #pointer) value
+=> #touch
+```
+Or more easily from its ``PreferenceSet``:
+``smalltalk
+
+``
 
 ## Application Preferences

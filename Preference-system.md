@@ -158,7 +158,7 @@ myPreferences allPreferences
 ## Saving to Disk Preferences
 Each one of the preferences, part of the Cuis-Smalltalk system preferences, can be set to be saved on disk and reload when the image is started. This option does not require the image to be saved to retain the preferences; the preferences are saved in a distinct file in the user base directory.
 
-**First**, you ensure the Cuis-Smalltalk preferences are saved in a distinct ``UserPrefs.txt`` file:
+**First**, you ensure the Cuis-Smalltalk preferences are saved in a distinct ``UserPrefs.txt`` file, at the ``DirectoryEntry userBaseDirectory`` location:
 ```smalltalk
 Preferences name: #useUserPrefsFile category: #system value: true.
 ```
@@ -168,7 +168,7 @@ Preferences name: #useUserPrefsFile category: #system value: true.
 Preferences at: #pointer put: #touch.
 Preferences saveToDisk: #pointer.
 ```
-Beware, only editing the preference value does not update its state on disk. 
-The saving of preferences is very limited, it only works with simple object as boolean, number, symbol and string. So be sure to use one if this type of object.
+Beware, only editing the preference value does not update its state on disk, you have to send the ``#saveToDisk:`` message too.
+The saving of preferences is very limited, it only works with simple object as boolean, number, symbol and string. So be sure to use one of this type of object.
 
 This save to disk mechanism only works with the Cuis-Smalltalk system preferences; if you decide to have your own Preferences system as described above it will not work. There are other options, though; read the ``fileIn/Out`` method category in the ``PreferenceSet`` class.

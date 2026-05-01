@@ -25,6 +25,7 @@ There are various types of preference as Boolean, BlockClosure, numbers, Array (
 ## Playing with the Preferences
 To interrogate a preferences, you need to know its symbols, Inspect [Ctrl]-i `Preferences allPreferences` to have the full list of the Cuis-Smalltalk system preferences. This is what does the World menu entry 'Preferences>All preferences...'
 
+### Preference Reading
 To read the value a preferences:
 ```smalltalk
 Preferences at: #soundQuickStart
@@ -41,7 +42,7 @@ You can also request a ``Preference`` instance:
 Preferences instanceAt: #pointer
 => Preference (#pointer = #(#touch #mouse)::#mouse) .
 ```
-Refer to the ``Preference`` class to discover what you can do with such instance:
+It gives information about its type. Above, the ``#pointer`` preference can take the value ``#touch`` or ``#mouse``. Refer to the ``Preference`` class to discover what you can do with such instance:
 ``smalltalk
 (Preferences instanceAt: #pointer) value
 => #mouse
@@ -50,26 +51,58 @@ Refer to the ``Preference`` class to discover what you can do with such instance
 (Preferences instanceAt: #pointer) category
 => #system
 ``
+
+
 Preferences are grouped in categories, but honestly, it is not very important:
 ```smalltalk
 Preferences categories 
 => #(#font #gui #programming #system)
 ```
+
+### Editing a Preference
 To change the value of a preference, you can do it from its instance:
 ```smalltalk
 (Preferences instanceAt: #pointer) value: #touch
 (Preferences instanceAt: #pointer) value
 => #touch
 ```
-Beware that the Preference system only loosely enforce type. The following will not raise an error:
+Or more simply from the ``PreferenceSet`` accessor:
 ```smalltalk
-(Preferences instanceAt: #pointer) value: #trackpad
+Preferences at: #pointer put: #touch
 ```
-#trackpad was not an option among the type #(#touch #mouse).
 
-A preference may be changed directly from the its ``PreferenceSet``:
+**Caution**, the Preference system only loosely enforce type. The following will not raise an error:
+```smalltalk
+Preferences at: #pointer put: #trackpad
+```
+``#trackpad`` was not an option among the preference type ``#(#touch #mouse)``.
+
+Additional attributes are more easily edited from the the preference instance, though:
+```smalltalk
+(Preferences instanceAt: #pointer) description: 'I define the type of tracking device'
+```
+
+
+### New Preference
+A preference may be added directly from the its ``PreferenceSet``:
+
+```smalltalk
+Preferences name: #animateWindow category: #gui value: true
+```
+This creates a new ``#animateWindow`` preference in the given category ``#gui`` with a true value. The Preference system deduce the type of the preference as a Boolean:
+```smalltalk
+Preferences at: #animateWindow 
+=> true
+Preferences instanceAt: #animateWindow 
+=> Preference (#animateWindow = Boolean::true)
+```
+
+**Beware**, adding a preference with an existing name and type will just edit its value:
 ```smalltalk
 Preferences name: #pointer category: #system value: #mouse
 ```
+
+
+
 
 ## Application Preferences

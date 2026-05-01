@@ -37,6 +37,15 @@ Preferences at: #messageCategoryAnnotations
 Preferences at: #pointer 
 => #mouse
 ```
+
+Alternatively, you can send the symbol directly to the Preferences instances:
+```smalltalk
+Preferences soundQuickStart.
+Preferences defaultAuthorName.
+Preferences messageCategoryAnnotations.
+```
+
+
 You can also request a ``Preference`` instance:
 ```smalltalk
 Preferences instanceAt: #pointer
@@ -144,4 +153,18 @@ myPreferences categories
 => #(#page) .
 myPreferences allPreferences
 => a Dictionary(#topMargin->Preference (#topMargin = SmallFloat64::1.5) ) .
+
+## Saving to Disk Preferences
+Each one of the preferences, part of the Cuis-Smalltalk system preferences, can be set to be saved on disk and reload when the image is started. This option does not require the image to be saved to retain the preferences; the preferences are saved in a distinct file in the user base directory.
+
+**First**, you ensure the Cuis-Smalltalk preferences are saved in a distinct ``UserPrefs.txt`` file:
+```smalltalk
+Preferences name: #useUserPrefsFile category: #system value: true.
 ```
+**Secondly**, after editing a preference, you instruct the preferences system to save it on file:
+```smalltalk
+```
+Preferences at: #pointer put: #touch.
+Preferences saveToDisk: #pointer.
+```
+Beware, 

@@ -161,10 +161,12 @@ Each one of the preferences, part of the Cuis-Smalltalk system preferences, can 
 ```smalltalk
 Preferences name: #useUserPrefsFile category: #system value: true.
 ```
+
 **Secondly**, after editing a preference, you instruct the preferences system to save it on file:
 ```smalltalk
-```
 Preferences at: #pointer put: #touch.
 Preferences saveToDisk: #pointer.
 ```
-Beware, 
+Beware, only editing the preference value does not update its state on disk.
+
+This save to disk mechanism only works with the Cuis-Smalltalk system preferences; if you decide to have your own Preferences system as described above it will not work. There are other options, though; read the ``fileIn/Out`` method category in the ``PreferenceSet`` class.

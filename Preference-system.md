@@ -84,18 +84,34 @@ Additional attributes are more easily edited from the the preference instance, t
 
 
 ### New Preference
-A preference may be added directly from the its ``PreferenceSet``:
+A preference may be added directly to its ``PreferenceSet``:
 
 ```smalltalk
 Preferences name: #animateWindow category: #gui value: true
 ```
-This creates a new ``#animateWindow`` preference in the given category ``#gui`` with a true value. The Preference system deduce the type of the preference as a Boolean:
+This creates a new ``#animateWindow`` preference in the given category ``#gui`` with a true value. The Preference system deduces the type of the preference as a Boolean:
 ```smalltalk
 Preferences at: #animateWindow 
 => true
 Preferences instanceAt: #animateWindow 
 => Preference (#animateWindow = Boolean::true)
 ```
+
+Another example, the new category ``#page`` of preference is added:
+```smalltalk
+Preferences name: #leftMargin category: #page value: 1.5
+Preferences at: #leftMargin
+=> 1.5
+Preferences instanceAt: #leftMargin
+=> Preference (#leftMargin = SmallFloat64::1.5) .
+```
+When editing a value with a different type, an error is emitted:
+```smalltalk
+Preferences at: #leftMargin put: true
+=> Error
+Preferences at: #animateWindow put: 1.5
+=> Error
+``` 
 
 **Beware**, adding a preference with an existing name and type will just edit its value:
 ```smalltalk

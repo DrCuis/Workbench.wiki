@@ -89,21 +89,24 @@ A preference may be added directly to its ``PreferenceSet``:
 ```smalltalk
 Preferences name: #animateWindow category: #gui value: true
 ```
-This creates a new ``#animateWindow`` preference in the given category ``#gui`` with a true value. The Preference system deduces the type of the preference as a Boolean:
+This creates a new ``#animateWindow`` preference in the given category ``#gui`` with a true value:
 ```smalltalk
 Preferences at: #animateWindow 
 => true
 Preferences instanceAt: #animateWindow 
 => Preference (#animateWindow = Boolean::true)
 ```
+**Observe how the Preference system deduces the type of the preference as a Boolean.**
 
-Another example, the new category ``#page`` of preference is added:
+Another example, where a new category ``#page`` is also added:
 ```smalltalk
 Preferences name: #leftMargin category: #page value: 1.5
 Preferences at: #leftMargin
 => 1.5
 Preferences instanceAt: #leftMargin
-=> Preference (#leftMargin = SmallFloat64::1.5) .
+=> Preference (#leftMargin = SmallFloat64::1.5)
+Preferences categories
+=> #(#font #gui #page #programming #system) .
 ```
 When editing a value with a different type, an error is emitted:
 ```smalltalk
@@ -113,12 +116,32 @@ Preferences at: #animateWindow put: 1.5
 => Error
 ``` 
 
+To add a description, do it when creating the preference:
+```smalltalk
+Preferences 
+   name: #rightMargin 
+   description: 'The right margin of a page in centimeter' 
+   category: #page 
+   type: nil 
+   value: 1.5.
+Preferences instanceAt: #rightMargin
+=> Preference (#rightMargin = SmallFloat64::1.5) .
+```
+**Observe** how the type is nil to let the preference system to deduce it.
+
 **Beware**, adding a preference with an existing name and type will just edit its value:
 ```smalltalk
 Preferences name: #pointer category: #system value: #mouse
 ```
 
-
-
-
 ## Application Preferences
+We expose above how new preferences and categories can be added to the own Cuis-Smalltalk system preferences. But you can also have your own ``PreferenceSet`` instance. This is what is done in Dr.Geo application.
+
+```smalltalk
+myPreferences := PreferenceSet new.
+myPreferences name: #topMargin category: #page value: 1.5.
+myPreferences categories
+=> #(#page) .
+myPreferences allPreferences
+=> a Dictionary(#topMargin->Preference (#topMargin = SmallFloat64::1.5) ) .
+```

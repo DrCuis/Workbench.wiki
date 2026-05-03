@@ -165,6 +165,8 @@ Each one of the preferences, part of the Cuis-Smalltalk system preferences, can 
 Preferences name: #useUserPrefsFile category: #system value: true.
 ```
 
+This option can also be turned on/off form the Cuis-Smalltalk system World menu: ``WorldMenu>Preferences>Save Prefs in UserPrefs.txt`` / ``WorldMenu>Preferences>Save Prefs in the image``.
+
 **Secondly**, after editing a preference, you instruct the preferences system to save it on file:
 ```smalltalk
 Preferences at: #pointer put: #touch.
@@ -174,3 +176,5 @@ Beware, only editing the preference value does not update its state on disk, you
 The saving of preferences is very limited, it only works with simple object as boolean, number, symbol and string. So be sure to use one of this type of object.
 
 This save to disk mechanism only works with the Cuis-Smalltalk system preferences; if you decide to have your own Preferences system as described above it will not work. There are other options, though; read the ``fileIn/Out`` method category in the ``PreferenceSet`` class.
+
+The preferences saved in the file ``UserPrefs.txt` are automatically read and installed during the Cuis-Smalltalk system start-up, the relevant option needs to be turn on, though (read above).

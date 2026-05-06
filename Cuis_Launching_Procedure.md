@@ -2,11 +2,11 @@
 *By Hilaire Fernandes*
 
 ## Sequence of Actions
-Right after starting a Cuis-Smalltalk system, once the image is load
-in memory, it executes a sequence of actions, part of its launching
+Right after starting a Cuis-Smalltalk system, once the image is loaded
+into memory, it executes a sequence of actions, part of its launching
 procedure.
 
-To know what are these actions and in which order they are executed is
+To know what these actions are, and in which order they are executed, is
 of first importance, particularly when developing an application with
 its own launching procedure.
 
@@ -37,13 +37,13 @@ it should not depend on any command line options.
 An application built with Cuis prepares its image from the standard
 Cuis Smalltalk image, mainly by installing the required packages,
 customizing it, then optionally installing a launching procedure --
-DrGeo proceeds that way.
+For example, [Dr. Geo](https://www.gnu.org/software/dr-geo/) proceeds in such a way.
 
 An application launching procedure is installed with the
 `AppLauncher` class. As written in the previous section, it is the
 last action of the Cuis launching procedure.
 
-In DrGeo, it is set during the image preparation:
+In Dr. Geo, it is set during the image preparation:
 
 ```smalltalk
    Smalltalk at: #drgeoApp put: DrGeoSystem.
@@ -51,8 +51,8 @@ In DrGeo, it is set during the image preparation:
 
 ```
 
-Then, in the end-user DrGeo application, it translates as the execution
-of the following code, as the last action of the Cuis launching procedure:
+Then, in the end-user Dr. Geo application, the code above translates as the execution
+of the following code, performed as the last action of the Cuis launching procedure:
 
 ```smalltalk
 DrGeoSystem launch

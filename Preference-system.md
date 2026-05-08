@@ -159,21 +159,23 @@ myPreferences allPreferences
 ## Saving to Disk Preferences
 Each one of the preferences, part of the Cuis-Smalltalk system preferences, can be set to be saved on disk and reload when the image is started. This option does not require the image to be saved to retain the preferences; the preferences are saved in a distinct file in the user base directory.
 
-**First**, you ensure the Cuis-Smalltalk preferences are saved in a distinct ``UserPrefs.txt`` file, at the ``DirectoryEntry userBaseDirectory`` location:
+### Ensure that the user preferences are saved 
+First, you need to ensure that the Cuis-Smalltalk preferences are saved in a distinct ``UserPrefs.txt`` file, at the ``DirectoryEntry userBaseDirectory`` location:
 ```smalltalk
 Preferences name: #useUserPrefsFile category: #system value: true.
 ```
 
 This option can also be toggled form the Cuis-Smalltalk system World menu: **WorldMenu>Preferences>Save Prefs in UserPrefs.txt** / **WorldMenu>Preferences>Save Prefs in the image**.
 
-**Secondly**, after editing a preference, you instruct the preferences system to save it on file:
+### Instruct the preference system to save it
+Then, after editing a preference, you can ask the Preferences to save it:
 ```smalltalk
 Preferences at: #pointer put: #touch.
 Preferences saveToDisk: #pointer.
 ```
-Beware that editing the preference value won't write to disk, for that you must send the `#saveToDisk:` message.
-The saving of preferences is very limited, it only works with simple object as boolean, number, symbol and string. So be sure to use one of these object types.
+Beware that just setting a preference value won't write to disk, for that you must send the `#saveToDisk:` message.
+The saving of preferences is very limited. It only works with simple objects such as boolean, number, symbol and string. So make sure to use one of these object types.
 
-This save to disk mechanism only works with the Cuis-Smalltalk system preferences; if you decide to have your own Preferences as described above it will not work. There are other options, though; read the *fileIn/Out* method category in the `PreferenceSet` class.
+This save to disk mechanism only works with the Cuis-Smalltalk system preferences; if you decide to have your own Preferences as described above, it won't work, but there are other options. See the *fileIn/Out* method category in the `PreferenceSet` class.
 
-The preferences saved in the file **UserPrefs.txt** are automatically read and installed during the Cuis-Smalltalk system start-up, the relevant option needs to be turn on, though (see above).
+The preferences saved in the file **UserPrefs.txt** are automatically read and installed during the Cuis-Smalltalk system start-up, but the relevant option needs to be turned on (see above).

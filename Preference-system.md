@@ -1,7 +1,7 @@
 _By Hilaire Fernandes_
 
 ## Introduction
-Cuis-Smalltalk has its preferences system designed in two classes `PreferenceSet` and `Preference`. Then there is this `Preferences` global variable for the preferences of the Cuis-Smalltalk system itself.
+Cuis-Smalltalk has its preferences system designed in two classes `PreferenceSet` and `Preference`. Then there is the `Preferences` global variable for the preferences of the Cuis-Smalltalk system itself.
 ```smalltalk
 Preferences 
 => a PreferenceSet .
@@ -9,7 +9,7 @@ Smalltalk at: #Preferences
 => a PreferenceSet .
 ```
 
-Each preference is a `Preference` instance, member of a ``PreferenceSet`` instance collected in a dictionary. Here a few preferences of the own Cuis-Smalltalk system preferences:
+Each preference is a `Preference` instance, and member of a `PreferenceSet` instance collected in a dictionary. Here are a few preferences from the Cuis-Smalltalk system preferences:
 ```smalltalk
 Preferences allPreferences
 =>  a Dictionary(
@@ -22,13 +22,13 @@ Preferences allPreferences
    #defaultLineSpacingFactor->Preference (#defaultLineSpacingFactor = SmallFloat64::1.15)
 ```
 
-There are various types of preference as Boolean, BlockClosure, numbers, Array (the preference can hold several values, example #messageCategoryAnnotations) and a value taken from a list (#pointer preference).
+There are various types of preference such as Boolean, BlockClosure, numbers, Array (where the preference can hold several values, for example see #messageCategoryAnnotations), and a value taken from a list (#pointer preference).
 
 ## Playing with the Preferences
-To interrogate a preferences, you need to know its symbols, Inspect [Ctrl]-i `Preferences allPreferences` to have the full list of the Cuis-Smalltalk system preferences. This is what does the World menu entry 'Preferences>All preferences...'
+To interrogate a preference, you need to know its symbols, Inspect [Ctrl]-i `Preferences allPreferences` to have the full list of the Cuis-Smalltalk system preferences. This is what the World menu entry 'Preferences>All preferences...' does.
 
 ### Preference Reading
-To read the value a preferences:
+To read the value of a preference:
 ```smalltalk
 Preferences at: #soundQuickStart
 => false
@@ -47,21 +47,20 @@ Preferences defaultAuthorName.
 Preferences messageCategoryAnnotations.
 ```
 
-
-You can also request a ``Preference`` instance:
+You can also request a particular `Preference`:
 ```smalltalk
 Preferences instanceAt: #pointer
 => Preference (#pointer = #(#touch #mouse)::#mouse) .
 ```
-It gives information about its type. Above, the ``#pointer`` preference can take the value ``#touch`` or ``#mouse``. Refer to the ``Preference`` class to discover what you can do with such instance:
-``smalltalk
+It provides information about its type. The `#pointer` preference above, can take the value `#touch` or `#mouse`. Refer to the `Preference` class to discover what you can do with such instance:
+```smalltalk
 (Preferences instanceAt: #pointer) value
 => #mouse
 (Preferences instanceAt: #pointer) type
 => #(#touch #mouse)
 (Preferences instanceAt: #pointer) category
 => #system
-``
+```
 
 
 Preferences are grouped in categories, but honestly, it is not very important:
@@ -77,16 +76,16 @@ To change the value of a preference, you can do it from its instance:
 (Preferences instanceAt: #pointer) value
 => #touch
 ```
-Or more simply from the ``PreferenceSet`` accessor:
+Or more simply from the `PreferenceSet` accessor:
 ```smalltalk
 Preferences at: #pointer put: #touch
 ```
 
-**Caution**, the Preference system only loosely enforce type. The following will not raise an error:
+**Caution**, the Preference system only loosely enforces type. The following will not raise an error:
 ```smalltalk
 Preferences at: #pointer put: #trackpad
 ```
-``#trackpad`` was not an option among the preference type ``#(#touch #mouse)``.
+`#trackpad` was not an option among the preference type `#(#touch #mouse)`.
 
 Additional attributes are more easily edited from the the preference instance, though:
 ```smalltalk
@@ -95,21 +94,21 @@ Additional attributes are more easily edited from the the preference instance, t
 
 
 ### New Preference
-A preference may be added directly to its ``PreferenceSet``:
+A preference may be added directly to its `PreferenceSet`:
 
 ```smalltalk
 Preferences name: #animateWindow category: #gui value: true
 ```
-This creates a new ``#animateWindow`` preference in the given category ``#gui`` with a true value:
+This creates a new `#animateWindow` preference in the given category `#gui` with a true value:
 ```smalltalk
 Preferences at: #animateWindow 
 => true
 Preferences instanceAt: #animateWindow 
 => Preference (#animateWindow = Boolean::true)
 ```
-**Observe how the Preference system deduces the type of the preference as a Boolean.**
+**Note how the Preference system deduces the type of the preference as a Boolean.**
 
-Another example, where a new category ``#page`` is also added:
+Another example, where a new category `#page` is also added:
 ```smalltalk
 Preferences name: #leftMargin category: #page value: 1.5
 Preferences at: #leftMargin
@@ -127,26 +126,26 @@ Preferences at: #animateWindow put: 1.5
 => Error
 ``` 
 
-To add a description, do it when creating the preference:
+You can describe a preference while creating it:
 ```smalltalk
 Preferences 
    name: #rightMargin 
-   description: 'The right margin of a page in centimeter' 
+   description: 'The right margin of a page in centimeters' 
    category: #page 
    type: nil 
    value: 1.5.
 Preferences instanceAt: #rightMargin
 => Preference (#rightMargin = SmallFloat64::1.5) .
 ```
-**Observe** how the type is nil to let the preference system to deduce it.
+**Note** how the type is `nil` to allow the preference system to deduce it.
 
-**Beware**, adding a preference with an existing name and type will just edit its value:
+**Beware**, adding a preference whose name already exists, will just overwrite it:
 ```smalltalk
 Preferences name: #pointer category: #system value: #mouse
 ```
 
 ## Application Preferences
-We expose above how new preferences and categories can be added to the own Cuis-Smalltalk system preferences. But you can also have your own ``PreferenceSet`` instance. This is what is done in Dr.Geo application.
+We expose above how new preferences and categories can be added to the own Cuis-Smalltalk system preferences. But you can also have your own `PreferenceSet` instance. This is what is done in the Dr. Geo application.
 
 ```smalltalk
 myPreferences := PreferenceSet new.

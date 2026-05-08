@@ -145,7 +145,7 @@ Preferences name: #pointer category: #system value: #mouse
 ```
 
 ## Application Preferences
-We expose above how new preferences and categories can be added to the own Cuis-Smalltalk system preferences. But you can also have your own `PreferenceSet` instance. This is what is done in the Dr. Geo application.
+We showed above how new preferences and categories can be added to the own Cuis-Smalltalk system preferences. But you can also have your own `PreferenceSet` instance. This is what is done in the Dr. Geo application.
 
 ```smalltalk
 myPreferences := PreferenceSet new.

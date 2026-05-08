@@ -171,7 +171,7 @@ This option can also be toggled form the Cuis-Smalltalk system World menu: **Wor
 Preferences at: #pointer put: #touch.
 Preferences saveToDisk: #pointer.
 ```
-Beware, only editing the preference value does not update its state on disk, you have to send the `#saveToDisk:` message too.
+Beware that editing the preference value won't write to disk, for that you must send the `#saveToDisk:` message.
 The saving of preferences is very limited, it only works with simple object as boolean, number, symbol and string. So be sure to use one of these object types.
 
 This save to disk mechanism only works with the Cuis-Smalltalk system preferences; if you decide to have your own Preferences as described above it will not work. There are other options, though; read the ``fileIn/Out`` method category in the `PreferenceSet` class.

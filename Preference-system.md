@@ -164,7 +164,7 @@ Each one of the preferences, part of the Cuis-Smalltalk system preferences, can 
 Preferences name: #useUserPrefsFile category: #system value: true.
 ```
 
-This option can also be toggled form the Cuis-Smalltalk system World menu: ``WorldMenu>Preferences>Save Prefs in UserPrefs.txt`` / ``WorldMenu>Preferences>Save Prefs in the image``.
+This option can also be toggled form the Cuis-Smalltalk system World menu: **WorldMenu>Preferences>Save Prefs in UserPrefs.txt** / **WorldMenu>Preferences>Save Prefs in the image**.
 
 **Secondly**, after editing a preference, you instruct the preferences system to save it on file:
 ```smalltalk

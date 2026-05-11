@@ -17,7 +17,7 @@ But using this wiki might facilitate the development of documentation. There is 
 
 ## References
 
-- [Description of the Cuis launching procedure](Cuis_Launching_Procedure)
+-
 
 ## Tutorial
 

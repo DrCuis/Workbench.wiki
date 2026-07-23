@@ -11,8 +11,16 @@ The two most important directories are ``cuisBaseDirectory`` and ``userBaseDirec
 ## userBase
 ### fileOuts
 ### logs
+### newPackages
+### savedChangeSets
+### userChanges
+### userDirectory:
+
+## roots
 
 ## smalltalkImage
 ### current
+
+## vm
 
 ## working

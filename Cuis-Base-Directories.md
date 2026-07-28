@@ -35,7 +35,7 @@ The default location to save new change sets, created directly from the system. 
 New change sets are created from the [Change Set Tool](https://drcuis.github.io/TheCuisBook/The-Change-Set.html).
 
 ### userChanges
-### userDirectory:
+The default location where are saved the code changes to the image by the user, when installing code from file, creating new classes or editing methods. Its path is ``userBaseDirectory / 'UserChanges'``
 
 ## roots
 

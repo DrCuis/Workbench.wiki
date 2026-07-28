@@ -25,7 +25,15 @@ It is the location of the Cuis-Smalltalk system logs and possibly the Transcript
 To ask the Transcript to log out on file too: ``Transcript logToFile: true``.
 
 ### newPackages
+The default location to save a new package, created directly from the system. Its path is ``userBaseDirectory / 'NewPackages'``
+
+New packages are created from the [Package Tool](https://drcuis.github.io/TheCuisBook/The-Package.html).
+
 ### savedChangeSets
+The default location to save new change sets, created directly from the system. Its path is ``userBaseDirectory / 'ChangeSets'``
+
+New change sets are created from the [Change Set Tool](https://drcuis.github.io/TheCuisBook/The-Change-Set.html).
+
 ### userChanges
 ### userDirectory:
 

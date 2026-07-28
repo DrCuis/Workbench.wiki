@@ -20,6 +20,10 @@ The location to save file-out of classes and methods. It defaults to ``userBaseD
 If a ``#userFileOutsDirectory`` preference is set, it is used as the alternate location for file-out: ``Preferences at: #userFileOutsDirectory put: '/home/toto/.config/cuis/FileOuts'``
 
 ### logs
+It is the location of the Cuis-Smalltalk system logs and possibly the Transcript output. Its path is  ``userBaseDirectory / 'Logs'``. There is no preference for alternate location, as it is the case for the file-outs.
+
+To ask the Transcript to log out on file too: ``Transcript logToFile: true``.
+
 ### newPackages
 ### savedChangeSets
 ### userChanges

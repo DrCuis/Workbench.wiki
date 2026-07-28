@@ -12,9 +12,13 @@ The two most important directories are ``cuisBaseDirectory`` and ``userBaseDirec
 
 The **userBaseDirectory** path is set in the ``#userBaseDirectory`` method of the ``DirectoryEntry`` class. It defaults to the current directory in the OS shell that starts Cuis, but if it happens to be the same as **cuisBaseDirectory** (see above), then it is set as a sibling of it. It is designed so to be comfortable for Cuis developers by default; their changes and stuff are created close enough to the Cuis instance they are running, so they are easy to find. It is also  flexible enough for application builders.
 
-The following paths in the remaining of this section are set as sub-paths to **userBaseDirectory*. Indeed, they contain contents created by the developer. These directories are development oriented with the exception of the logs directory which may also be used to report information about the execution status of a Cuis application.
+The following paths in the remaining of this section are set as sub-paths to **userBaseDirectory**. Indeed, they contain contents created by the developer. These directories are development oriented with the exception of the logs directory which may also be used to report information about the execution status of a Cuis application.
 
 ### fileOuts
+The location to save file-out of classes and methods. It defaults to ``userBaseDirectory / 'FileOuts'``. 
+
+If a ``#userFileOutsDirectory`` preference is set, it is used as the alternate location for file-out: ``Preferences at: #userFileOutsDirectory put: '/home/toto/.config/cuis/FileOuts'``
+
 ### logs
 ### newPackages
 ### savedChangeSets
